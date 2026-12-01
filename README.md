@@ -21,9 +21,10 @@ podman run -d --name web-8090 -p 8090:80 \
   nginx:1.31.2
 
 podman ps
+
 CONTAINER ID  IMAGE                           COMMAND               CREATED         STATUS         PORTS                 NAMES
+
 1d406aa0589d  docker.io/library/nginx:latest  nginx -g daemon o...  57 minutes ago  Up 57 minutes  0.0.0.0:8090->80/tcp  web-8090
-[ygt@localserver0 ~]$ 
 
 
 
